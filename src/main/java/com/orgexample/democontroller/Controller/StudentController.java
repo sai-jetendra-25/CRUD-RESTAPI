@@ -29,7 +29,7 @@ public class StudentController {
 
 
     @PostMapping
-    public List<UserDetails> Createuser(ResponseBody CreateDto) {
-        
+    public UserDetails createUser(@RequestBody CreateDto createDto) {
+        return userService.createUser(createDto);
     }
 }

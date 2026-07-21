@@ -14,6 +14,10 @@ public class UserDetails {
         this.phone = phone;
     }
 
+    public UserDetails() {
+
+    }
+
     public int getId() {
         return id;
     }

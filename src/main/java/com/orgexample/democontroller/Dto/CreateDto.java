@@ -4,6 +4,7 @@ public class CreateDto {
     private int id;
     private String name;
     private String email;
+    private int phone;
 
     public int getId() {
         return id;
@@ -44,5 +45,4 @@ public class CreateDto {
         this.phone = phone;
     }
 
-    private int phone;
 }
