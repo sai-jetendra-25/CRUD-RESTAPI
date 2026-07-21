@@ -1,6 +1,7 @@
 package com.orgexample.democontroller.Repository;
 
 
+import com.orgexample.democontroller.Dto.CreateDto;
 import com.orgexample.democontroller.Dto.UserDetails;
 import org.springframework.stereotype.Repository;
 
@@ -29,5 +30,18 @@ public class UserRepository {
             }
         }
         return null;
+    }
+
+    public UserDetails addUser(CreateDto createDto) {
+        UserDetails newUser = new UserDetails();
+
+        newUser.setId(createDto.getId());
+        newUser.setName(createDto.getName());
+        newUser.setEmail(createDto.getEmail());
+        newUser.setPhone(createDto.getPhone());
+
+        user.add(newUser);
+
+        return newUser;
     }
 }

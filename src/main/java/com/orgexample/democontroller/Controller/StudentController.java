@@ -1,5 +1,6 @@
 package com.orgexample.democontroller.Controller;
 
+import com.orgexample.democontroller.Dto.CreateDto;
 import com.orgexample.democontroller.Dto.UserDetails;
 import com.orgexample.democontroller.Service.UserService;
 import org.springframework.web.bind.annotation.*;
@@ -24,5 +25,11 @@ public class StudentController {
     @GetMapping("/{id}")
     public UserDetails getuserbyid(@PathVariable int id) {
         return userService.getid(id);
+    }
+
+
+    @PostMapping
+    public List<UserDetails> Createuser(ResponseBody CreateDto) {
+        
     }
 }

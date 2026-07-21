@@ -1,6 +1,7 @@
 package com.orgexample.democontroller.Service;
 
 
+import com.orgexample.democontroller.Dto.CreateDto;
 import com.orgexample.democontroller.Dto.UserDetails;
 import com.orgexample.democontroller.Repository.UserRepository;
 import org.springframework.stereotype.Service;
@@ -21,5 +22,9 @@ public class UserService {
 
     public UserDetails getid(int id) {
         return userRepository.FindUserById(id);
+    }
+
+    public UserDetails createUser(CreateDto createDto) {
+        return userRepository.addUser(createDto);
     }
 }
